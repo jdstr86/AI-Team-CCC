@@ -1,0 +1,18 @@
+# 워커 이름 (바꿔도 돼요, 주소가 https://이름.○○.workers.dev 가 돼요)
+name = "ai-team-jisi"
+main = "src/index.js"
+compatibility_date = "2026-12-01"
+workers_dev = true
+
+# 15분마다 완료 알림·자동 바통·위조 확인, 정각 회차엔 멈춘 일 확인, 아침엔 살아 있다는 신호
+# (무료 계정은 크론 5개까지, 이것 1개 사용)
+[triggers]
+crons = ["*/15 * * * *"]
+
+[vars]
+# setup-notion 이 알려 준 데이터 소스 ID를 따옴표 안에 붙여 넣어요 (비밀값 아님)
+NOTION_DATA_SOURCE_ID = "여기에-데이터-소스-ID"
+# (선택) 이미 쓰던 큐를 연결할 때만: 이 시각 이후에 완료된 행만 알림, 예 "2027-01-01T09:00:00+09:00"
+NOTIFY_SINCE = ""
+# (선택) 이미 쓰던 큐를 연결할 때만: 이 시각 이후에 만든 지시자 행만 확인 코드 검사
+VERIFY_SINCE = ""

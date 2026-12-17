@@ -1,0 +1,13 @@
+{
+  "name": "ai-team-jisi",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "check": "node check.mjs",
+    "test": "node test/run.mjs",
+    "setup-notion": "node setup-notion.mjs",
+    "register": "node register-commands.mjs",
+    "deploy": "node check.mjs && npx wrangler deploy"
+  }
+}
